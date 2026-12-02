@@ -1,5 +1,5 @@
 <!-- Header wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=170&section=header&text=Giresh%20Komal%20Velaga&fontSize=40&fontColor=ffffff&fontAlignY=34&desc=Agentic%20AI%20%26%20GenAI%20Engineer%20%C2%B7%20Retrieval%20%C2%B7%20Guardrails&descAlignY=56&descSize=16&animation=twinkling" width="100%" alt="Giresh Komal Velaga" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=170&section=header&text=Giresh%20Komal%20Velaga&fontSize=40&fontColor=ffffff&fontAlignY=34&desc=Agentic%20AI%20%C2%B7%20GenAI%20%C2%B7%20Retrieval%20%C2%B7%20Guardrails&descAlignY=56&descSize=16&animation=twinkling" width="100%" alt="Giresh Komal Velaga" />
 
 <div align="center">
 
